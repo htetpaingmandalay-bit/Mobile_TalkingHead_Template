@@ -1,3 +1,15 @@
+## 📱 ဖုန်းဖြင့် အခမဲ့ အသုံးပြုရန် (Google Colab — GitHub အကောင့်မလို)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/htetpaingmandalay-bit/Mobile_TalkingHead_Template/blob/main/Run_On_Mobile.ipynb)
+
+1. **Free API Key ယူရန်:** [aistudio.google.com/apikey](https://aistudio.google.com/apikey) မှာ ကိုယ့် Gmail နဲ့ ဝင်ပြီး **Create API key** နှိပ်ကာ Copy ကူးထားပါ *(ပထမဆုံးတစ်ခါသာ လုပ်ရန်)*။
+2. **Setup & Drive ချိတ်ရန်:** အပေါ်က **Open in Colab** ခလုတ်ကို ဖုန်း Chrome ဖြင့် ဖွင့်ပြီး **အဆင့် ၁** မှာ API Key ထည့်ကာ Play (▶) နှိပ်၍ Google Drive ချိတ်ပါ *(၂–၃ မိနစ်ခန့် စောင့်ရပါမည်)*။
+3. **ဗီဒီယိုထည့်ရန်:** ဖုန်း Google Drive App → `Antigravity_Pipeline/input/` ထဲ Edit လုပ်မည့် Talking-Head ဗီဒီယို (`.mp4`) ထည့်ပါ *(ကိုယ်ပိုင် Reference ဗီဒီယို၊ Font၊ SFX၊ Music များကိုလည်း သက်ဆိုင်ရာ ဖိုဒါများထဲ ထည့်နိုင်သည်)*။
+4. **စာတန်းစစ် & Style ရွေးရန်:** Colab တွင် **အဆင့် ၂ → ၃ → ၄** ကို အစဉ်လိုက် နှိပ်ပြီး မြန်မာစာတန်းနှင့် Preview ပုံ စစ်ဆေးပါ။
+5. **Render ထုတ်ရန်:** စိတ်ကြိုက်ဖြစ်ပါက **အဆင့် ၅** ကို နှိပ်ပါ — 9:16 ဗီဒီယိုအချောသည် Google Drive `Antigravity_Pipeline/output/` ထဲ အလိုအလျောက် ရောက်ရှိသွားပါမည်။
+
+---
+
 # 🎬 Mobile Talking-Head AI Video Editor Template (Burmese 9:16 TikTok / Reels)
 
 > **ဖုန်းတစ်လုံးတည်းနဲ့ Laptop အရည်အသွေးအတိုင်း မြန်မာ Talking-Head TikTok / Reels ဗီဒီယိုတွေကို AI နဲ့ အလိုအလျောက် တည်းဖြတ်နိုင်တဲ့ Public Template ပါ။**
