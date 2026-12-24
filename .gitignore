@@ -1,0 +1,54 @@
+# ============================================================
+# Mobile_TalkingHead_Template — strict secret & media blocklist
+# ============================================================
+
+# --- Secrets (BYOK: every user brings their OWN GEMINI_API_KEY) ---
+.env
+*.env*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+token*.json
+service_account*.json
+client_secret*.json
+
+# --- Dependencies & caches ---
+node_modules/
+venv/
+.venv/
+.venv_*/
+__pycache__/
+*.py[cod]
+.cache/
+.bundle-check/
+remotion/.remotion/
+
+# --- Per-video working data & outputs (never committed) ---
+work/
+output/
+input/
+custom_assets/
+drive_inbox/
+
+# --- Raw media (NEVER commit raw videos) ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.avi
+
+# --- Remotion runtime staging (re-created on every render) ---
+remotion/public/media/
+remotion/public/fonts/*.ttf
+remotion/public/fonts/*.otf
+remotion/public/fonts/*.TTF
+remotion/public/fonts/vault/
+
+# --- Temp / OS noise ---
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

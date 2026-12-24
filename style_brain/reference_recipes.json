@@ -1,0 +1,864 @@
+{
+  "schema_version": "1.0-lightweight-recipes",
+  "generated_at": "2026-12-24T03:31:21.007301Z",
+  "note": "Lightweight visual & pacing DNA distilled from 20 reference reels (zero raw MP4 files committed).",
+  "global_quality_rules": {
+    "zero_forehead_dark_pills": true,
+    "zero_repeated_white_arch_crops": true,
+    "min_graphic_text_px": 38,
+    "subtitle_px_range": [
+      58,
+      76
+    ],
+    "hero_headline_px_range": [
+      80,
+      130
+    ],
+    "voice_target_lufs": -14.0,
+    "true_peak_ceiling_db": -1.5,
+    "ffmpeg_amix_normalize": 0
+  },
+  "total_recipes": 20,
+  "recipes": [
+    {
+      "slug": "augmented_reality_advertising_instagram_hili",
+      "style_name": "Dubai Sunny Gold Commercial",
+      "style_summary": "Clean lifestyle/real-estate talking-head with behind-subject pinned polaroid photo cards, frosted glass growth-chart overlay, warm gold/white dual-tone bold headlines, vertical-slat wipe transitions, and crisp B-roll cutaways. Voice + sparse SFX (no continuous BGM).",
+      "pacing": {
+        "duration_sec": 36.76,
+        "scene_cut_count": 13,
+        "avg_seconds_per_cut": 2.63,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "bright_commercial",
+      "palette": {
+        "accent": "#FACC15",
+        "accent_secondary": "#B45309",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#FFFBEB",
+        "canvas_bg_2": "#FEF08A",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "dubai_gold_commercial",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "dubai_tilted_card",
+        "aroll_chrome": "none",
+        "description": "Bright commercial talking-head with tilted floating preview card peeking beside speaker + sunny warm-yellow radial cutaways with dashed circular orbits & crisp shadowed macOS window card"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_ViralKinetic",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 0.82
+      }
+    },
+    {
+      "slug": "be_the_voice_of_the_stone",
+      "style_name": "MAI Architectural Slate & Orange Bar",
+      "style_summary": "Neutral palette with ivory backgrounds and bold sans-serif typography. Features floating image cards and rack-focus transitions for a professional, high-end feel.",
+      "pacing": {
+        "duration_sec": 32.01,
+        "scene_cut_count": 3,
+        "avg_seconds_per_cut": 8.0,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "natural",
+      "palette": {
+        "accent": "#F97316",
+        "accent_secondary": "#EA580C",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#EAEAEA",
+        "canvas_bg_2": "#DCDCDC",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "mai_awards_orange_bar_minimal",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "orange_bar_slate",
+        "aroll_chrome": "none",
+        "description": "Ultra-minimal off-white architectural slate featuring a bold vertical orange bar (#F97316) alongside a narrow framed live-video slit"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_ViralKinetic",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 9.37
+      }
+    },
+    {
+      "slug": "cinematic_podcast_edit_podcast_editing_video",
+      "style_name": "Cinematic Podcast (Luke Belmar)",
+      "style_summary": "Moody dark-studio podcast edit pairing refined editorial serif captions with bold sans/red emphasis keywords, dark spotlight circular speaker cutout, glowing red metric badges, and centered rounded B-roll frames on a dark grid canvas.",
+      "pacing": {
+        "duration_sec": 26.52,
+        "scene_cut_count": 3,
+        "avg_seconds_per_cut": 6.63,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#FF3B3B",
+        "accent_secondary": "#C81E1E",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#040406",
+        "canvas_bg_2": "#180507",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "cinematic_podcast_luke",
+        "use_floating_pills": true,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "cinematic_grid_portrait",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "Pitch-black dark-grid cutaways with diagonal neon crimson laser slash, circular red-ring live speaker portrait at top, red L-bracketed [Strikethrough / Solid Red Block] contrast card, and glowing red pointer notification badge (3177 style)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 4.15
+      }
+    },
+    {
+      "slug": "comment_google_and_ill_send_you",
+      "style_name": "Clean Split-Screen AI UI & Arched Speaker",
+      "style_summary": "High-key studio footage blended with clean white software interfaces. Features bold centered captions and vibrant orange accents.",
+      "pacing": {
+        "duration_sec": 31.58,
+        "scene_cut_count": 7,
+        "avg_seconds_per_cut": 3.95,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "bright_commercial",
+      "palette": {
+        "accent": "#EA580C",
+        "accent_secondary": "#111827",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#F6F5F2",
+        "canvas_bg_2": "#EAE7E0",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "google_clean_split_arch_ui",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "split_arch_ui",
+        "aroll_chrome": "none",
+        "description": "Clean off-white 50/50 split-screen pairing a crisp macOS/AI workflow card with dark timer pill on top and a wide arch-topped live speaker frame below"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_ViralKinetic",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 0.63
+      }
+    },
+    {
+      "slug": "dr_plants_12_videos_billions_of",
+      "style_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+      "style_summary": "Warm ivory backgrounds with elegant serif typography and floating cards. Minimalist layouts emphasize stats via clean motion.",
+      "pacing": {
+        "duration_sec": 35.36,
+        "scene_cut_count": 6,
+        "avg_seconds_per_cut": 5.05,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "natural",
+      "palette": {
+        "accent": "#111827",
+        "accent_secondary": "#3F3F46",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#F3F2EE",
+        "canvas_bg_2": "#E7E5DE",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "dr_plants_12_filmstrip_serif",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "natural_aroll",
+        "aroll_chrome": "none",
+        "description": "Clean warm talking-head alternating with warm-ivory cutaways displaying a horizontal 13-tile mini filmstrip & cleanly underlined charcoal typography"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_ViralKinetic",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 8.5
+      }
+    },
+    {
+      "slug": "dr_plants_being_10_better_is",
+      "style_name": "Dr Plants Editorial Vector",
+      "style_summary": "High-retention editorial creator style alternating warm talking-head A-roll (with inline italic/bold blue keyword highlights and floating glass stat pills) with ultra-clean light off-white data cards (dot-matrix stat, semicircular gauge meter, Venn/flow diagrams, dark hexagon question spotlight).",
+      "pacing": {
+        "duration_sec": 44.77,
+        "scene_cut_count": 3,
+        "avg_seconds_per_cut": 11.19,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "natural",
+      "palette": {
+        "accent": "#38BDF8",
+        "accent_secondary": "#0F6CBD",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#F6F9FC",
+        "canvas_bg_2": "#E3ECF5",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "dr_plants_editorial",
+        "use_floating_pills": true,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "pip_floating_card",
+        "aroll_chrome": "none",
+        "description": "Floating rounded portrait PiP over giant royal-blue hook text + airy ice-blue dot-matrix & semicircular tick-mark gauge dial cutaways + dark midnight-navy glowing cyan hexagon + crisp white elevated chart pills"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 8.93
+      }
+    },
+    {
+      "slug": "falta_tempo_netoda_vez_que_nao",
+      "style_name": "Falta Tempo Pure Kinetic",
+      "style_summary": "Minimalist dark-background talking-head punch-in style using crisp centered white sans captions at chest level, sudden inline cursive red accent keyword pops with underline flourish, and a warm orange film-burn flash transition.",
+      "pacing": {
+        "duration_sec": 19.69,
+        "scene_cut_count": 6,
+        "avg_seconds_per_cut": 2.81,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "high_contrast_dark",
+      "palette": {
+        "accent": "#F43F5E",
+        "accent_secondary": "#BE123C",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#09090B",
+        "canvas_bg_2": "#180A0E",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "falta_tempo_pure_kinetic",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "pure_punch_aroll",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "100% pure talking-head kinetic edit! Zero full-screen cutaways, zero floating pills, zero charts — relies on rapid rhythmic punch-ins and high-impact stacked white/crimson kinetic typography directly over chest"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 11.17
+      }
+    },
+    {
+      "slug": "how_to_spice_up_your_talking",
+      "style_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+      "style_summary": "Dark high-contrast aesthetic featuring vibrant glowing typography and floating social profile overlays. Fast-paced cuts emphasize key phrases with color-coded text pops.",
+      "pacing": {
+        "duration_sec": 13.57,
+        "scene_cut_count": 2,
+        "avg_seconds_per_cut": 4.52,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#FACC15",
+        "accent_secondary": "#22C55E",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#09090B",
+        "canvas_bg_2": "#1A170D",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "spice_up_dark_glow_cards",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "dark_spotlight_aroll",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "100% on-speaker moody dark spotlight A-roll featuring 3 glowing gold-bordered badge cards floating above head + oversized kinetic glowing captions"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 2.21
+      }
+    },
+    {
+      "slug": "motion_design_trends_success_video_motion",
+      "style_name": "Motion Trends Fiery Glow",
+      "style_summary": "Fast-paced studio talking-head with warm orange/white kinetic glow captions at mid-chest, subtle translucent dark caption box for key questions, and crisp white flash-cut transitions.",
+      "pacing": {
+        "duration_sec": 18.81,
+        "scene_cut_count": 9,
+        "avg_seconds_per_cut": 1.88,
+        "rhythm_tier": "fast"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#FF7A1A",
+        "accent_secondary": "#C2410C",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#0B0705",
+        "canvas_bg_2": "#241106",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "motion_trends_amber_focus",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "amber_glow_aroll",
+        "aroll_chrome": "warm_amber_rim",
+        "description": "100% on-speaker dark-studio kinetic edit with warm fiery orange ambient atmosphere + signature thin-bordered dark glass focus-frame box framing key phrases directly over chest (zero full-screen cutaways or charts)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 10.63
+      }
+    },
+    {
+      "slug": "reel_1_stop_creating_start_capturing",
+      "style_name": "Stop Creating Dark Analytics",
+      "style_summary": "Signature clean editorial talking-head reel alternating warm desk A-roll (ultra-clean minimal white center-chest captions) with off-white shadow-textured title cards, structured 3-tier platform mockup list (YouTube/Podcast/Call), YouTube retention-graph cutaway, floating dark iOS share/reach cards, and centered quoted CTA.",
+      "pacing": {
+        "duration_sec": 51.43,
+        "scene_cut_count": 12,
+        "avg_seconds_per_cut": 3.96,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "warm_film",
+      "palette": {
+        "accent": "#EF4444",
+        "accent_secondary": "#B91C1C",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#FAF7F2",
+        "canvas_bg_2": "#EDE7DD",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "reel1_dark_analytics",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "rec_bracket_aroll",
+        "aroll_chrome": "none",
+        "description": "Clean warm desk A-roll + dark YouTube video-player split cutaway (live video player + title/subscribe bar) + sleek dark translucent floating Reach/Metric progress bar card at lower chest + ultra-minimal warm-cream single-line typography interstitial with fine geometric arcs"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 8.94
+      }
+    },
+    {
+      "slug": "reel_5_gary_vee_personal_brand",
+      "style_name": "Gary Vee Editorial Paper",
+      "style_summary": "Voice + SFX only (no music) high-clarity case-study reel combining fast talking-head A-roll with off-white paper-grain explainer slides (massive 14M red/black stat, TOP 100 editorial card, magazine cover, camera/comment/repurpose diagram steps, and dark DM CTA card).",
+      "pacing": {
+        "duration_sec": 58.67,
+        "scene_cut_count": 18,
+        "avg_seconds_per_cut": 3.09,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "natural",
+      "palette": {
+        "accent": "#EF4444",
+        "accent_secondary": "#18181B",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#F7F6F2",
+        "canvas_bg_2": "#E7E5DF",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "gary_vee_paper_steps",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "gary_vee_dslr_camera",
+        "aroll_chrome": "none",
+        "description": "Tactile crinkled light editorial paper stages with subtle hand-drawn corner pen doodles, serif italic 'Step one/two/three' eyebrow + bold charcoal headline, DSLR camera viewfinder holding live speaker, crisp white iOS comment bubble with red hand-drawn circle, and rounded phone clip with curved pen arrow"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_PaperEditorial",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 5.8
+      }
+    },
+    {
+      "slug": "reels_editing_tutorial_clean_minimal_style",
+      "style_name": "Clean Minimal Lime Viewfinder",
+      "style_summary": "Dark-studio talking-head tutorial featuring clean minimal white primary captions paired with large lime-green bold display accent keywords, behind-subject oversized title, circular halo speaker zoom, and camera REC viewfinder with stacked frosted red-tinted checklist pills.",
+      "pacing": {
+        "duration_sec": 17.08,
+        "scene_cut_count": 1,
+        "avg_seconds_per_cut": 8.54,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#C4F135",
+        "accent_secondary": "#EF4444",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#0A0B0D",
+        "canvas_bg_2": "#181C14",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "reels_tutorial_lime_rec",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "lime_rec_viewfinder",
+        "aroll_chrome": "rec_viewfinder_corners",
+        "description": "100% on-speaker dark studio edit! Thin white camera [ • REC ] corner viewfinder frame, glowing circular focus ring around speaker on key questions, and sleek stacked dark crimson-glow alert bars (⚠️ / ✖) over lower chest (zero full-screen cutaways or charts)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 8.2
+      }
+    },
+    {
+      "slug": "rich_dad_vs_poor_dad_rich",
+      "style_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+      "style_summary": "Dark library backdrop with high-contrast cyan and white typography. Features keyword-driven overlays and occasional 2D conceptual illustrations.",
+      "pacing": {
+        "duration_sec": 57.21,
+        "scene_cut_count": 3,
+        "avg_seconds_per_cut": 14.3,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#22D3EE",
+        "accent_secondary": "#0E4A66",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#9EC5D6",
+        "canvas_bg_2": "#4E6D7C",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "rich_dad_cyan_podcast_vector",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "cyan_podcast_aroll",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "Moody studio podcast A-roll with cyan keyword pops alternating with soft slate-blue 2D conceptual dashed-circle vector diagrams"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 6.99
+      }
+    },
+    {
+      "slug": "sometimes_the_idea_you_cant_let",
+      "style_name": "2into9 Warm Brand Story",
+      "style_summary": "Narrative brand-story talking-head blending desk A-roll (muted italic white primary + glowing amber-orange bold italic emphasis keywords) with warm film-burn wipes, 2x2 collage split-screen, macro tactile B-roll with center captions, and dark metallic logo outro.",
+      "pacing": {
+        "duration_sec": 62.41,
+        "scene_cut_count": 29,
+        "avg_seconds_per_cut": 2.08,
+        "rhythm_tier": "fast"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "warm_film",
+      "palette": {
+        "accent": "#F59E0B",
+        "accent_secondary": "#B45309",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#1A1612",
+        "canvas_bg_2": "#0D0B09",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "story_2into9_doc_panels",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "doc_warm_aroll",
+        "aroll_chrome": "none",
+        "description": "Warm cinematic documentary talking-head alternating with sleek multi-panel framed horizontal split-story collages featuring bold centered golden-amber kinetic titles across the seam (zero pills, zero charts/gauges)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_SplitStage",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 8.33
+      }
+    },
+    {
+      "slug": "thinking_with_the_wrong_head_john",
+      "style_name": "Ivory Dossier Grid & Red Calendar Tag",
+      "style_summary": "Blends warm ivory textures with dark studio shots using tactile polaroids, phone UI, and serif type for a documentary feel.",
+      "pacing": {
+        "duration_sec": 61.41,
+        "scene_cut_count": 3,
+        "avg_seconds_per_cut": 15.35,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#DC2626",
+        "accent_secondary": "#991B1B",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#F3EFE4",
+        "canvas_bg_2": "#E6DFCE",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "kiriakou_ivory_dossier_calendar",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "dossier_aroll",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "Moody dark studio interview alternating with ivory graph-paper dossier cutaways holding monochrome pinned photo & red-topped flip calendar badge"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 8.97
+      }
+    },
+    {
+      "slug": "trial_reels_the_smart_way_to",
+      "style_name": "Trial Reels Blue Brackets & Phone Mockup",
+      "style_summary": "Warm interior lighting paired with cool blue accents and bold kinetic typography. Features glassmorphic UI overlays and fast-paced 3D motion graphics.",
+      "pacing": {
+        "duration_sec": 50.76,
+        "scene_cut_count": 16,
+        "avg_seconds_per_cut": 2.99,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "high_contrast_dark",
+      "palette": {
+        "accent": "#38BDF8",
+        "accent_secondary": "#3B82F6",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#05070B",
+        "canvas_bg_2": "#0E172A",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "trial_reels_blue_phone_brackets",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "blue_bracket_split",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "Pitch-black asymmetric split framing live speaker inside bright royal-blue L-corner brackets + glowing cyan phone mockup flanked by ghosted side phones"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_ViralKinetic",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 10.24
+      }
+    },
+    {
+      "slug": "viral_reels_edit_after_effects_free",
+      "style_name": "Viral AE Graph-Paper Blueprint",
+      "style_summary": "Crisp high-contrast creator edit alternating dark-studio talking-head A-roll (with bold red stat + white handwritten script dual-font pop) with bright off-white graph-paper motion cards featuring bold gray sans headers, framed artwork, and animated analog clock cutout.",
+      "pacing": {
+        "duration_sec": 11.81,
+        "scene_cut_count": 4,
+        "avg_seconds_per_cut": 2.36,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "high_contrast_dark",
+      "palette": {
+        "accent": "#EF4444",
+        "accent_secondary": "#27272A",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#ECEEEF",
+        "canvas_bg_2": "#DFE3E7",
+        "is_light_cutaway": true
+      },
+      "visual_grammar": {
+        "composer_mode": "viral_ae_graph_blueprint",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": true,
+        "hook_stage": "dark_red_stat_aroll",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "Dark high-contrast studio A-roll alternating with crisp light-gray architectural graph-paper square blueprint cutaways (#ECEEEF) featuring a giant soft gray curved ribbon behind, bold charcoal top & bottom headlines, and a clean centerpiece vector object inside the graph square (zero floating pills on A-roll)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_PaperEditorial",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 15.24
+      }
+    },
+    {
+      "slug": "your_bachelors_degree_in_italy_could",
+      "style_name": "Italy Diagonal & Split-Text Explainer",
+      "style_summary": "Energetic vertical explainer with behind-subject diagonal color banner & italic/bold hook, floating photo thumbnails above head, frosted glass feature pills with thin white outlines, behind-subject circular timer + split text, floating profile stat card, and bold red CTA pill.",
+      "pacing": {
+        "duration_sec": 27.07,
+        "scene_cut_count": 7,
+        "avg_seconds_per_cut": 3.38,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "bright_commercial",
+      "palette": {
+        "accent": "#22C55E",
+        "accent_secondary": "#DC2626",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#FFFFFF",
+        "canvas_bg_2": "#F1F5F9",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "italy_diagonal_explainer",
+        "use_floating_pills": true,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "diagonal_red_ribbon",
+        "aroll_chrome": "diagonal_red_corner_ribbon",
+        "description": "100% live-speaker energetic bright explainer! Bold solid crimson-red diagonal top-left corner banner on hook, frosted circular radial counter ring above speaker on stats, split left/right flanking kinetic text on key beats, and vivid red speech-pointer CTA badge above head (zero opaque full-screen cutaways)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_SplitStage",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 10.34
+      }
+    },
+    {
+      "slug": "video_ideias_imagens_de_movimento_midias",
+      "style_name": "Warm Lime Bokeh & Glass Data Charts",
+      "style_summary": "Warm, high-contrast aesthetic using dark glassmorphism overlays and vibrant yellow typography. Features dynamic data visualizations and clean, centered framing.",
+      "pacing": {
+        "duration_sec": 81.27,
+        "scene_cut_count": 0,
+        "avg_seconds_per_cut": 81.27,
+        "rhythm_tier": "deliberate"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "warm_film",
+      "palette": {
+        "accent": "#BEF264",
+        "accent_secondary": "#EAB308",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#14130F",
+        "canvas_bg_2": "#262116",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "persian_top_header_glass_chart",
+        "use_floating_pills": false,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "persian_top_header",
+        "aroll_chrome": "warm_amber_rim",
+        "description": "100% on-speaker warm bokeh A-roll with top-of-frame gold/lime header and lower-third translucent dark glass bar/line data charts (zero opaque cutaways)"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": false,
+        "sfx_spikes_per_10s": 5.54
+      }
+    },
+    {
+      "slug": "video_best_islamic_videos_for_youtube",
+      "style_name": "Warm Glass Top Icons & Neon Lime Pills",
+      "style_summary": "Dark studio aesthetic featuring vibrant orange light leaks, frosted glass UI pills, and bold rounded typography. High-energy motion graphics and floating icons punctuate the talking-head delivery.",
+      "pacing": {
+        "duration_sec": 65.11,
+        "scene_cut_count": 17,
+        "avg_seconds_per_cut": 3.62,
+        "rhythm_tier": "medium"
+      },
+      "typography": {
+        "caption_zone": "lower_mid",
+        "caption_style": "",
+        "dual_font_pattern": "inline_mixed",
+        "min_subtitle_px": 58,
+        "max_subtitle_px": 76,
+        "min_graphic_text_px": 38
+      },
+      "color_grade": "moody_dark",
+      "palette": {
+        "accent": "#A3E635",
+        "accent_secondary": "#FACC15",
+        "text_primary": "#FFFFFF",
+        "canvas_bg": "#101210",
+        "canvas_bg_2": "#1D221A",
+        "is_light_cutaway": false
+      },
+      "visual_grammar": {
+        "composer_mode": "lime_glow_top_icons_pills",
+        "use_floating_pills": true,
+        "use_fullscreen_cutaways": false,
+        "hook_stage": "lime_top_icons",
+        "aroll_chrome": "cinematic_vignette",
+        "description": "100% on-speaker dark studio A-roll with 3 glowing warm-glass square icon tiles floating above head + neon-lime bordered dark capsule pills at lower chest"
+      },
+      "uses_fullscreen_cutaways": true,
+      "recommended_standalone_engine": "Style_CinematicDark",
+      "audio_profile": {
+        "bgm_present_estimate": true,
+        "sfx_spikes_per_10s": 7.22
+      }
+    }
+  ]
+}

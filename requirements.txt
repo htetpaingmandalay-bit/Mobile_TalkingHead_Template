@@ -1,0 +1,20 @@
+# Core pipeline (Stage 1 ingest, SFX/BGM mixing, QA, font registration)
+numpy>=1.26
+fonttools>=4.50
+python-dotenv>=1.0
+
+# Optional local transcription fallback (CPU int8) when Gemini is unavailable
+faster-whisper>=1.0
+
+# Acoustic forced alignment (Meta MMS-300M CTC via torchaudio).
+# cloud_setup.sh installs the CPU-only torch wheels first (small, no CUDA),
+# so these lines are satisfied without pulling multi-GB GPU builds.
+torch>=2.2
+torchaudio>=2.2
+uroman>=1.3
+psutil>=5.9
+
+# Optional Google Drive API backend (only used if a service-account / OAuth
+# token is provided; the default mobile flow uses the Antigravity Google Drive plugin)
+google-api-python-client>=2.100
+google-auth>=2.25

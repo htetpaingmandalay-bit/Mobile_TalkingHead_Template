@@ -1,0 +1,1092 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-23T13:31:21.380986Z",
+  "total_references_indexed": 20,
+  "hook_modules": [
+    {
+      "id": "pip_floating_card",
+      "name": "Editorial Floating PiP 3-Card Hook",
+      "description": "Rounded live speaker PiP frame flanked by crisp concept cards & animated headline.",
+      "best_for": "story_hook",
+      "source_references": [
+        {
+          "slug": "augmented_reality_advertising_instagram_hili",
+          "short_name": "Dubai Sunny Gold Commercial",
+          "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4"
+        },
+        {
+          "slug": "dr_plants_12_videos_billions_of",
+          "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+          "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        }
+      ]
+    },
+    {
+      "id": "split_arch_ai_cards",
+      "name": "Clean 50/50 Arch Split-Screen Hook",
+      "description": "Upper visual concept card paired cleanly above an arch-cropped live speaker frame.",
+      "best_for": "framework_hook",
+      "source_references": [
+        {
+          "slug": "comment_google_and_ill_send_you",
+          "short_name": "Clean Split-Screen AI UI & Arched Speaker",
+          "file": "Comment GOOGLE and I’ll send you the link. Google just put out an official set of skills [Video]   Interior de estudio, Lead generation.mp4"
+        },
+        {
+          "slug": "sometimes_the_idea_you_cant_let",
+          "short_name": "2into9 Warm Brand Story",
+          "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4"
+        },
+        {
+          "slug": "trial_reels_the_smart_way_to",
+          "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+          "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4"
+        }
+      ]
+    },
+    {
+      "id": "cinematic_crimson_ring_hook",
+      "name": "Cinematic Spotlight Ring & Bold Hook",
+      "description": "Moody graded speaker with subtle spotlight ring & bold kinetic hook statement.",
+      "best_for": "contrarian_hook",
+      "source_references": [
+        {
+          "slug": "cinematic_podcast_edit_podcast_editing_video",
+          "short_name": "Cinematic Podcast (Luke Belmar)",
+          "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4"
+        },
+        {
+          "slug": "how_to_spice_up_your_talking",
+          "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+          "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4"
+        },
+        {
+          "slug": "rich_dad_vs_poor_dad_rich",
+          "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+          "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4"
+        }
+      ]
+    },
+    {
+      "id": "dslr_paper_hook",
+      "name": "Paper Scrapbook Viewfinder Hook",
+      "description": "Tactile paper border + camera viewfinder frame around live speaker with highlighted hook tag.",
+      "best_for": "personal_story_hook",
+      "source_references": [
+        {
+          "slug": "reel_5_gary_vee_personal_brand",
+          "short_name": "Gary Vee Editorial Paper",
+          "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4"
+        },
+        {
+          "slug": "thinking_with_the_wrong_head_john",
+          "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+          "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4"
+        }
+      ]
+    },
+    {
+      "id": "dark_youtube_player_hook",
+      "name": "Dark Analytics Telemetry Opener",
+      "description": "Dark obsidian HUD header bar + bold contrast hook over zoomed live speaker.",
+      "best_for": "data_hook",
+      "source_references": [
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "video_ideias_imagens_de_movimento_midias",
+          "short_name": "Warm Lime Bokeh & Glass Data Charts",
+          "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4"
+        }
+      ]
+    },
+    {
+      "id": "punch_zoom_kinetic_hook",
+      "name": "High-Energy Punch-Zoom Kinetic Hook",
+      "description": "Clean full-bleed speaker with rhythmic punch-zoom, subtle corner brackets & active-word highlight.",
+      "best_for": "viral_hook",
+      "source_references": [
+        {
+          "slug": "falta_tempo_netoda_vez_que_nao",
+          "short_name": "Falta Tempo Pure Kinetic",
+          "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4"
+        },
+        {
+          "slug": "motion_design_trends_success_video_motion",
+          "short_name": "Motion Trends Fiery Glow",
+          "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4"
+        },
+        {
+          "slug": "reels_editing_tutorial_clean_minimal_style",
+          "short_name": "Clean Minimal Lime Viewfinder",
+          "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4"
+        },
+        {
+          "slug": "video_best_islamic_videos_for_youtube",
+          "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+          "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4"
+        }
+      ]
+    },
+    {
+      "id": "blueprint_graph_hook",
+      "name": "Technical Graph-Paper Callout Hook",
+      "description": "Crisp graph-paper frame overlay with registration corners & high-impact hook headline.",
+      "best_for": "strategy_hook",
+      "source_references": [
+        {
+          "slug": "viral_reels_edit_after_effects_free",
+          "short_name": "Viral AE Graph-Paper Blueprint",
+          "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4"
+        }
+      ]
+    },
+    {
+      "id": "diagonal_ribbon_hook",
+      "name": "Diagonal Accent Ribbon Hook",
+      "description": "Energetic accent ribbon banner + clean live speaker framing for immediate scroll-stop.",
+      "best_for": "explainer_hook",
+      "source_references": [
+        {
+          "slug": "be_the_voice_of_the_stone",
+          "short_name": "MAI Architectural Slate & Orange Bar",
+          "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4"
+        },
+        {
+          "slug": "your_bachelors_degree_in_italy_could",
+          "short_name": "Italy Diagonal & Split-Text Explainer",
+          "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4"
+        }
+      ]
+    }
+  ],
+  "visual_broll_modules": [
+    {
+      "id": "floating_icon_callout_aroll",
+      "name": "Floating Vector Icon & Callout Over A-Roll",
+      "surface": "aroll",
+      "is_cutaway": false,
+      "best_for": [
+        "example",
+        "explanation",
+        "tip",
+        "cta"
+      ],
+      "description": "Speaker remains live while a crisp floating vector icon badge & short Burmese label pop in above/beside head with smooth rack-focus depth.",
+      "source_references": [
+        {
+          "slug": "augmented_reality_advertising_instagram_hili",
+          "short_name": "Dubai Sunny Gold Commercial",
+          "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "how_to_spice_up_your_talking",
+          "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+          "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4"
+        },
+        {
+          "slug": "trial_reels_the_smart_way_to",
+          "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+          "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4"
+        },
+        {
+          "slug": "video_best_islamic_videos_for_youtube",
+          "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+          "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4"
+        },
+        {
+          "slug": "your_bachelors_degree_in_italy_could",
+          "short_name": "Italy Diagonal & Split-Text Explainer",
+          "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4"
+        }
+      ]
+    },
+    {
+      "id": "oversized_kinetic_typography",
+      "name": "Oversized Kinetic Typography Beat",
+      "surface": "dark_card",
+      "is_cutaway": true,
+      "best_for": [
+        "punchline",
+        "contrarian_truth",
+        "mantra"
+      ],
+      "description": "Full-screen high-impact kinetic Burmese typography beat with animated accent underline/strikethrough and rhythmic scale pop.",
+      "source_references": [
+        {
+          "slug": "be_the_voice_of_the_stone",
+          "short_name": "MAI Architectural Slate & Orange Bar",
+          "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4"
+        },
+        {
+          "slug": "falta_tempo_netoda_vez_que_nao",
+          "short_name": "Falta Tempo Pure Kinetic",
+          "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4"
+        },
+        {
+          "slug": "motion_design_trends_success_video_motion",
+          "short_name": "Motion Trends Fiery Glow",
+          "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4"
+        },
+        {
+          "slug": "reels_editing_tutorial_clean_minimal_style",
+          "short_name": "Clean Minimal Lime Viewfinder",
+          "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4"
+        }
+      ]
+    },
+    {
+      "id": "dark_data_hud_chart_gauge",
+      "name": "Dark Data HUD — Animated SVG Gauge / Equalizer",
+      "surface": "dark_card",
+      "is_cutaway": true,
+      "best_for": [
+        "stat",
+        "risk_analysis",
+        "metrics"
+      ],
+      "description": "Dark obsidian telemetry canvas with real animated SVG semicircular risk gauge (sweeping needle) OR glowing 13-bar equalizer chart.",
+      "source_references": [
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "how_to_spice_up_your_talking",
+          "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+          "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4"
+        },
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "rich_dad_vs_poor_dad_rich",
+          "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+          "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4"
+        },
+        {
+          "slug": "video_ideias_imagens_de_movimento_midias",
+          "short_name": "Warm Lime Bokeh & Glass Data Charts",
+          "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4"
+        }
+      ]
+    },
+    {
+      "id": "split_screen_arch_pip",
+      "name": "50/50 Split-Screen Arch / Phone Stage",
+      "surface": "light_card",
+      "is_cutaway": true,
+      "best_for": [
+        "process",
+        "demo",
+        "framework"
+      ],
+      "description": "Clean top UI concept card or phone mockup stacked above an arch-cropped live talking-head frame (strictly max 1x per video).",
+      "source_references": [
+        {
+          "slug": "comment_google_and_ill_send_you",
+          "short_name": "Clean Split-Screen AI UI & Arched Speaker",
+          "file": "Comment GOOGLE and I’ll send you the link. Google just put out an official set of skills [Video]   Interior de estudio, Lead generation.mp4"
+        },
+        {
+          "slug": "trial_reels_the_smart_way_to",
+          "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+          "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4"
+        }
+      ]
+    },
+    {
+      "id": "paper_collage_scrapbook",
+      "name": "Tactile Paper Scrapbook / Dossier Card",
+      "surface": "light_card",
+      "is_cutaway": true,
+      "best_for": [
+        "story",
+        "quote",
+        "real_life_example"
+      ],
+      "description": "Warm textured ivory paper / dossier grid with hand-drawn accent circle, stamped eyebrow tag, and crisp editorial card.",
+      "source_references": [
+        {
+          "slug": "reel_5_gary_vee_personal_brand",
+          "short_name": "Gary Vee Editorial Paper",
+          "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4"
+        },
+        {
+          "slug": "sometimes_the_idea_you_cant_let",
+          "short_name": "2into9 Warm Brand Story",
+          "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4"
+        },
+        {
+          "slug": "thinking_with_the_wrong_head_john",
+          "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+          "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4"
+        },
+        {
+          "slug": "viral_reels_edit_after_effects_free",
+          "short_name": "Viral AE Graph-Paper Blueprint",
+          "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4"
+        }
+      ]
+    },
+    {
+      "id": "editorial_vector_matrix_card",
+      "name": "Editorial Vector Dot-Matrix / Filmstrip Card",
+      "surface": "light_card",
+      "is_cutaway": true,
+      "best_for": [
+        "ranking",
+        "numbers",
+        "iteration"
+      ],
+      "description": "Crisp editorial light-canvas 13-dot matrix or filmstrip grid where numbered tiles animate sequentially to highlight the spoken stat.",
+      "source_references": [
+        {
+          "slug": "be_the_voice_of_the_stone",
+          "short_name": "MAI Architectural Slate & Orange Bar",
+          "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4"
+        },
+        {
+          "slug": "dr_plants_12_videos_billions_of",
+          "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+          "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "viral_reels_edit_after_effects_free",
+          "short_name": "Viral AE Graph-Paper Blueprint",
+          "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4"
+        }
+      ]
+    },
+    {
+      "id": "animated_step_timeline",
+      "name": "Animated 3-Step Progression / Orbital Loop",
+      "surface": "dark_card",
+      "is_cutaway": true,
+      "best_for": [
+        "steps",
+        "cycle",
+        "habit_loop"
+      ],
+      "description": "Animated 3-stage cycle / stacked progression cards revealing step-by-step in sync with the speaker's rhythm.",
+      "source_references": [
+        {
+          "slug": "dr_plants_12_videos_billions_of",
+          "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+          "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "reel_5_gary_vee_personal_brand",
+          "short_name": "Gary Vee Editorial Paper",
+          "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4"
+        }
+      ]
+    },
+    {
+      "id": "rack_focus_glass_metric",
+      "name": "Rack-Focus Blurred A-Roll + Frosted Metric Bar",
+      "surface": "aroll",
+      "is_cutaway": false,
+      "best_for": [
+        "progress",
+        "growth",
+        "takeaway"
+      ],
+      "description": "Live speaker gently rack-focus blurs behind a sleek translucent glass progress/metric card that animates horizontally.",
+      "source_references": [
+        {
+          "slug": "augmented_reality_advertising_instagram_hili",
+          "short_name": "Dubai Sunny Gold Commercial",
+          "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4"
+        },
+        {
+          "slug": "cinematic_podcast_edit_podcast_editing_video",
+          "short_name": "Cinematic Podcast (Luke Belmar)",
+          "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4"
+        },
+        {
+          "slug": "motion_design_trends_success_video_motion",
+          "short_name": "Motion Trends Fiery Glow",
+          "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4"
+        },
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "video_ideias_imagens_de_movimento_midias",
+          "short_name": "Warm Lime Bokeh & Glass Data Charts",
+          "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4"
+        }
+      ]
+    },
+    {
+      "id": "visual_comparison_split",
+      "name": "Visual Mindset Comparison Split (X vs Check)",
+      "surface": "dark_card",
+      "is_cutaway": true,
+      "best_for": [
+        "contrast",
+        "school_vs_life",
+        "mindset_shift"
+      ],
+      "description": "Two-panel contrast layout pairing a struck-through limiting mindset against an L-bracketed glowing winning mindset.",
+      "source_references": [
+        {
+          "slug": "cinematic_podcast_edit_podcast_editing_video",
+          "short_name": "Cinematic Podcast (Luke Belmar)",
+          "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4"
+        },
+        {
+          "slug": "rich_dad_vs_poor_dad_rich",
+          "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+          "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4"
+        },
+        {
+          "slug": "sometimes_the_idea_you_cant_let",
+          "short_name": "2into9 Warm Brand Story",
+          "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4"
+        },
+        {
+          "slug": "thinking_with_the_wrong_head_john",
+          "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+          "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4"
+        },
+        {
+          "slug": "your_bachelors_degree_in_italy_could",
+          "short_name": "Italy Diagonal & Split-Text Explainer",
+          "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4"
+        }
+      ]
+    },
+    {
+      "id": "punch_zoom_active_keyword",
+      "name": "Punch-Zoom Talking Head + Viewfinder / Keyword Pop",
+      "surface": "aroll",
+      "is_cutaway": false,
+      "best_for": [
+        "emphasis",
+        "transition_beat",
+        "book_prop_safe"
+      ],
+      "description": "Dynamic punch-zoom on live speaker with crisp minimalist corner focus brackets or glowing top eyebrow badge — keeps physical props unobstructed.",
+      "source_references": [
+        {
+          "slug": "falta_tempo_netoda_vez_que_nao",
+          "short_name": "Falta Tempo Pure Kinetic",
+          "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4"
+        },
+        {
+          "slug": "reels_editing_tutorial_clean_minimal_style",
+          "short_name": "Clean Minimal Lime Viewfinder",
+          "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4"
+        },
+        {
+          "slug": "video_best_islamic_videos_for_youtube",
+          "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+          "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4"
+        }
+      ]
+    }
+  ],
+  "caption_systems": [
+    {
+      "id": "active_word_pill",
+      "name": "Active-Word Solid Pill Highlighter",
+      "description": "Spoken Burmese emphasis keyword pops inside a high-contrast solid accent pill while surrounding words keep crisp dark stroke + shadow.",
+      "source_references": [
+        {
+          "slug": "reel_5_gary_vee_personal_brand",
+          "short_name": "Gary Vee Editorial Paper",
+          "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4"
+        },
+        {
+          "slug": "reels_editing_tutorial_clean_minimal_style",
+          "short_name": "Clean Minimal Lime Viewfinder",
+          "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4"
+        },
+        {
+          "slug": "video_best_islamic_videos_for_youtube",
+          "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+          "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4"
+        },
+        {
+          "slug": "your_bachelors_degree_in_italy_could",
+          "short_name": "Italy Diagonal & Split-Text Explainer",
+          "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4"
+        }
+      ]
+    },
+    {
+      "id": "viral_stroke_pop",
+      "name": "Bold Viral Stroke + Hard Offset Shadow",
+      "description": "Punchy large Burmese typography with sharp 4px dark stroke, hard drop shadow, and vivid accent keyword scaling.",
+      "source_references": [
+        {
+          "slug": "cinematic_podcast_edit_podcast_editing_video",
+          "short_name": "Cinematic Podcast (Luke Belmar)",
+          "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4"
+        },
+        {
+          "slug": "falta_tempo_netoda_vez_que_nao",
+          "short_name": "Falta Tempo Pure Kinetic",
+          "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4"
+        },
+        {
+          "slug": "rich_dad_vs_poor_dad_rich",
+          "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+          "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4"
+        },
+        {
+          "slug": "viral_reels_edit_after_effects_free",
+          "short_name": "Viral AE Graph-Paper Blueprint",
+          "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4"
+        }
+      ]
+    },
+    {
+      "id": "dual_scale_kinetic",
+      "name": "Dual-Scale Kinetic Editorial Hierarchy",
+      "description": "Hero Burmese keywords scale 1.28x larger in Accent font with crisp animated underline sweep and lower dark gradient scrim.",
+      "source_references": [
+        {
+          "slug": "dr_plants_12_videos_billions_of",
+          "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+          "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "motion_design_trends_success_video_motion",
+          "short_name": "Motion Trends Fiery Glow",
+          "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4"
+        },
+        {
+          "slug": "trial_reels_the_smart_way_to",
+          "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+          "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4"
+        }
+      ]
+    },
+    {
+      "id": "frosted_strip",
+      "name": "Clean Frosted Translucent Subtitle Strip",
+      "description": "Sleek dark-glass rounded subtitle pill at lower third guaranteeing 100% contrast over bright white shirts and busy backgrounds.",
+      "source_references": [
+        {
+          "slug": "comment_google_and_ill_send_you",
+          "short_name": "Clean Split-Screen AI UI & Arched Speaker",
+          "file": "Comment GOOGLE and I’ll send you the link. Google just put out an official set of skills [Video]   Interior de estudio, Lead generation.mp4"
+        },
+        {
+          "slug": "how_to_spice_up_your_talking",
+          "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+          "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4"
+        },
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "video_ideias_imagens_de_movimento_midias",
+          "short_name": "Warm Lime Bokeh & Glass Data Charts",
+          "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4"
+        }
+      ]
+    },
+    {
+      "id": "left_editorial_bar",
+      "name": "Left-Accent Editorial Documentary Block",
+      "description": "Left-aligned Burmese block anchored by a crisp 8px vertical accent bar and dark gradient backing for effortless reading.",
+      "source_references": [
+        {
+          "slug": "augmented_reality_advertising_instagram_hili",
+          "short_name": "Dubai Sunny Gold Commercial",
+          "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4"
+        },
+        {
+          "slug": "be_the_voice_of_the_stone",
+          "short_name": "MAI Architectural Slate & Orange Bar",
+          "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4"
+        },
+        {
+          "slug": "sometimes_the_idea_you_cant_let",
+          "short_name": "2into9 Warm Brand Story",
+          "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4"
+        },
+        {
+          "slug": "thinking_with_the_wrong_head_john",
+          "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+          "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4"
+        }
+      ]
+    }
+  ],
+  "pacing_and_transitions": [
+    {
+      "id": "zoom_blur_punch",
+      "name": "Zoom-Blur Punch Cuts",
+      "transition_families": [
+        "zoom_blur_punch",
+        "blur_pulse"
+      ],
+      "pattern_interrupt_sec": 4.2,
+      "source_references": [
+        {
+          "slug": "cinematic_podcast_edit_podcast_editing_video",
+          "short_name": "Cinematic Podcast (Luke Belmar)",
+          "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4"
+        },
+        {
+          "slug": "rich_dad_vs_poor_dad_rich",
+          "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+          "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4"
+        },
+        {
+          "slug": "thinking_with_the_wrong_head_john",
+          "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+          "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4"
+        },
+        {
+          "slug": "video_ideias_imagens_de_movimento_midias",
+          "short_name": "Warm Lime Bokeh & Glass Data Charts",
+          "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4"
+        },
+        {
+          "slug": "viral_reels_edit_after_effects_free",
+          "short_name": "Viral AE Graph-Paper Blueprint",
+          "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4"
+        }
+      ]
+    },
+    {
+      "id": "whip_blur_sweep",
+      "name": "Directional Whip-Blur Sweeps",
+      "transition_families": [
+        "whip_blur",
+        "optical_dissolve"
+      ],
+      "pattern_interrupt_sec": 4.5,
+      "source_references": [
+        {
+          "slug": "motion_design_trends_success_video_motion",
+          "short_name": "Motion Trends Fiery Glow",
+          "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4"
+        },
+        {
+          "slug": "reel_5_gary_vee_personal_brand",
+          "short_name": "Gary Vee Editorial Paper",
+          "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4"
+        },
+        {
+          "slug": "trial_reels_the_smart_way_to",
+          "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+          "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4"
+        },
+        {
+          "slug": "your_bachelors_degree_in_italy_could",
+          "short_name": "Italy Diagonal & Split-Text Explainer",
+          "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4"
+        }
+      ]
+    },
+    {
+      "id": "rack_focus_editorial_cut",
+      "name": "Rack-Focus Editorial Smooth Flow",
+      "transition_families": [
+        "blur_pulse",
+        "optical_dissolve",
+        "zoom_blur_punch"
+      ],
+      "pattern_interrupt_sec": 4.8,
+      "source_references": [
+        {
+          "slug": "augmented_reality_advertising_instagram_hili",
+          "short_name": "Dubai Sunny Gold Commercial",
+          "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4"
+        },
+        {
+          "slug": "comment_google_and_ill_send_you",
+          "short_name": "Clean Split-Screen AI UI & Arched Speaker",
+          "file": "Comment GOOGLE and I’ll send you the link. Google just put out an official set of skills [Video]   Interior de estudio, Lead generation.mp4"
+        },
+        {
+          "slug": "dr_plants_12_videos_billions_of",
+          "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+          "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4"
+        },
+        {
+          "slug": "dr_plants_being_10_better_is",
+          "short_name": "Dr Plants Editorial Vector",
+          "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4"
+        },
+        {
+          "slug": "how_to_spice_up_your_talking",
+          "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+          "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4"
+        },
+        {
+          "slug": "reel_1_stop_creating_start_capturing",
+          "short_name": "Stop Creating Dark Analytics",
+          "file": "Reel 1 - Stop Creating Start Capturing (final).mp4"
+        },
+        {
+          "slug": "sometimes_the_idea_you_cant_let",
+          "short_name": "2into9 Warm Brand Story",
+          "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4"
+        }
+      ]
+    },
+    {
+      "id": "micro_zoom_rhythm",
+      "name": "High-Retention Micro-Zoom Rhythm",
+      "transition_families": [
+        "zoom_blur_punch",
+        "whip_blur"
+      ],
+      "pattern_interrupt_sec": 3.8,
+      "source_references": [
+        {
+          "slug": "be_the_voice_of_the_stone",
+          "short_name": "MAI Architectural Slate & Orange Bar",
+          "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4"
+        },
+        {
+          "slug": "falta_tempo_netoda_vez_que_nao",
+          "short_name": "Falta Tempo Pure Kinetic",
+          "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4"
+        },
+        {
+          "slug": "reels_editing_tutorial_clean_minimal_style",
+          "short_name": "Clean Minimal Lime Viewfinder",
+          "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4"
+        },
+        {
+          "slug": "video_best_islamic_videos_for_youtube",
+          "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+          "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4"
+        }
+      ]
+    }
+  ],
+  "reference_technique_matrix": [
+    {
+      "slug": "augmented_reality_advertising_instagram_hili",
+      "short_name": "Dubai Sunny Gold Commercial",
+      "file": "Augmented reality advertising   Instagram hilight ideas, Social media campaign design, Adobe photoshop design.mp4",
+      "composer_mode": "dubai_gold_commercial",
+      "hook_module": "pip_floating_card",
+      "visual_broll_modules": [
+        "rack_focus_glass_metric",
+        "floating_icon_callout_aroll"
+      ],
+      "caption_system": "left_editorial_bar",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Luxe metallic-accent floating glass card over speaker, clean eyebrow + stacked editorial hierarchy"
+    },
+    {
+      "slug": "be_the_voice_of_the_stone",
+      "short_name": "MAI Architectural Slate & Orange Bar",
+      "file": "Be the Voice of the Stone Industry   MAI Awards 2026   Stop motion graphic, Stop motion animation, Stopmotion animation.mp4",
+      "composer_mode": "mai_awards_orange_bar_minimal",
+      "hook_module": "diagonal_ribbon_hook",
+      "visual_broll_modules": [
+        "oversized_kinetic_typography",
+        "editorial_vector_matrix_card"
+      ],
+      "caption_system": "left_editorial_bar",
+      "pacing_style": "micro_zoom_rhythm",
+      "extracted_best_techniques": "Bold accent bar divider, crisp minimal typography card with high-contrast statement framing"
+    },
+    {
+      "slug": "cinematic_podcast_edit_podcast_editing_video",
+      "short_name": "Cinematic Podcast (Luke Belmar)",
+      "file": "Cinematic Podcast Edit   Podcast Editing   Video edit template with text, How to do video editing tutorials, Trending reels video.mp4",
+      "composer_mode": "cinematic_podcast_luke",
+      "hook_module": "cinematic_crimson_ring_hook",
+      "visual_broll_modules": [
+        "visual_comparison_split",
+        "rack_focus_glass_metric"
+      ],
+      "caption_system": "viral_stroke_pop",
+      "pacing_style": "zoom_blur_punch",
+      "extracted_best_techniques": "Circular speaker portrait cutout, strikethrough vs L-bracket contrast split, crimson focal halo, bold moody captions"
+    },
+    {
+      "slug": "comment_google_and_ill_send_you",
+      "short_name": "Clean Split-Screen AI UI & Arched Speaker",
+      "file": "Comment GOOGLE and I’ll send you the link. Google just put out an official set of skills [Video]   Interior de estudio, Lead generation.mp4",
+      "composer_mode": "google_clean_split_arch_ui",
+      "hook_module": "split_arch_ai_cards",
+      "visual_broll_modules": [
+        "split_screen_arch_pip"
+      ],
+      "caption_system": "frosted_strip",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Clean 50/50 split-screen with arch-topped speaker frame below & structured UI card above (used strictly ONCE per video)"
+    },
+    {
+      "slug": "dr_plants_12_videos_billions_of",
+      "short_name": "Dr Plants Ivory Filmstrip & Editorial Mix",
+      "file": "Dr Plants 12 videos. Billions of views.   Podcast clip, Youtube growth, Million views.mp4",
+      "composer_mode": "dr_plants_12_filmstrip_serif",
+      "hook_module": "pip_floating_card",
+      "visual_broll_modules": [
+        "editorial_vector_matrix_card",
+        "animated_step_timeline"
+      ],
+      "caption_system": "dual_scale_kinetic",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Clean editorial 12/13-tile filmstrip progression card, generous ivory whitespace, crisp numbered focus tile"
+    },
+    {
+      "slug": "dr_plants_being_10_better_is",
+      "short_name": "Dr Plants Editorial Vector",
+      "file": "Dr Plants Being 10% better is a 10x view multiplier. [Video]   Youtube growth, Start youtube, Video editing.mp4",
+      "composer_mode": "dr_plants_editorial",
+      "hook_module": "pip_floating_card",
+      "visual_broll_modules": [
+        "editorial_vector_matrix_card",
+        "floating_icon_callout_aroll",
+        "dark_data_hud_chart_gauge",
+        "animated_step_timeline"
+      ],
+      "caption_system": "dual_scale_kinetic",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Floating PiP 3-card hook, 13-dot editorial stat matrix, animated SVG semicircle gauge, 3-step orbital loop, frosted icon pills"
+    },
+    {
+      "slug": "falta_tempo_netoda_vez_que_nao",
+      "short_name": "Falta Tempo Pure Kinetic",
+      "file": "Falta tempo néToda vez que não fazemos algo sempre colocamos a culpa o bendito tempo, “to ocupado” “amanhã faço” e nu… [Vídeo]   Cortes virais, Videomaker aesthetic, Logomarca odontologia.mp4",
+      "composer_mode": "falta_tempo_pure_kinetic",
+      "hook_module": "punch_zoom_kinetic_hook",
+      "visual_broll_modules": [
+        "oversized_kinetic_typography",
+        "punch_zoom_active_keyword"
+      ],
+      "caption_system": "viral_stroke_pop",
+      "pacing_style": "micro_zoom_rhythm",
+      "extracted_best_techniques": "Zero-clutter punchy kinetic hero underline typography, rhythmic micro-zoom cuts on spoken emphasis"
+    },
+    {
+      "slug": "how_to_spice_up_your_talking",
+      "short_name": "Dark Spotlight Glow Cards & Kinetic Pop",
+      "file": "How to Spice Up Your Talking Head Videos with Dynamic Captions 🚀   Talking head video with captions, Video editing text, Captions for talking head.mp4",
+      "composer_mode": "spice_up_dark_glow_cards",
+      "hook_module": "cinematic_crimson_ring_hook",
+      "visual_broll_modules": [
+        "floating_icon_callout_aroll",
+        "dark_data_hud_chart_gauge"
+      ],
+      "caption_system": "frosted_strip",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Dark spotlight floating glass metric cards, crisp icon+label callouts with soft halo lighting"
+    },
+    {
+      "slug": "motion_design_trends_success_video_motion",
+      "short_name": "Motion Trends Fiery Glow",
+      "file": "Motion design trends   Success video, Motion graphics tutorial, Content video.mp4",
+      "composer_mode": "motion_trends_amber_focus",
+      "hook_module": "punch_zoom_kinetic_hook",
+      "visual_broll_modules": [
+        "rack_focus_glass_metric",
+        "oversized_kinetic_typography"
+      ],
+      "caption_system": "dual_scale_kinetic",
+      "pacing_style": "whip_blur_sweep",
+      "extracted_best_techniques": "Glowing corner focus-frame brackets around speaker, warm spotlight contrast, high-energy emphasis keywords"
+    },
+    {
+      "slug": "reel_1_stop_creating_start_capturing",
+      "short_name": "Stop Creating Dark Analytics",
+      "file": "Reel 1 - Stop Creating Start Capturing (final).mp4",
+      "composer_mode": "reel1_dark_analytics",
+      "hook_module": "dark_youtube_player_hook",
+      "visual_broll_modules": [
+        "dark_data_hud_chart_gauge",
+        "rack_focus_glass_metric",
+        "animated_step_timeline"
+      ],
+      "caption_system": "frosted_strip",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Dark analytics Reach progress bar over speaker, stacked 3-card progression UI, clean viewfinder bracket markers"
+    },
+    {
+      "slug": "reel_5_gary_vee_personal_brand",
+      "short_name": "Gary Vee Editorial Paper",
+      "file": "Reel 5 - Gary Vee Personal Brand (v22 final, no music).mp4",
+      "composer_mode": "gary_vee_paper_steps",
+      "hook_module": "dslr_paper_hook",
+      "visual_broll_modules": [
+        "paper_collage_scrapbook",
+        "animated_step_timeline"
+      ],
+      "caption_system": "active_word_pill",
+      "pacing_style": "whip_blur_sweep",
+      "extracted_best_techniques": "Crinkled paper scrapbook canvas, red hand-drawn circle emphasis, iOS comment bubble card, tactile pen-doodle steps"
+    },
+    {
+      "slug": "reels_editing_tutorial_clean_minimal_style",
+      "short_name": "Clean Minimal Lime Viewfinder",
+      "file": "Reels Editing Tutorial Clean & Minimal Style   The talk show with danielle, If the prospects have to meet me danielle, Caption styles for reels.mp4",
+      "composer_mode": "reels_tutorial_lime_rec",
+      "hook_module": "punch_zoom_kinetic_hook",
+      "visual_broll_modules": [
+        "oversized_kinetic_typography",
+        "punch_zoom_active_keyword"
+      ],
+      "caption_system": "active_word_pill",
+      "pacing_style": "micro_zoom_rhythm",
+      "extracted_best_techniques": "Minimalist [• REC] viewfinder HUD, oversized strike-through kinetic typography over speaker, punch-zoom rhythm"
+    },
+    {
+      "slug": "rich_dad_vs_poor_dad_rich",
+      "short_name": "Rich Dad Cyan Podcast & 2D Vector Diagram",
+      "file": "Rich Dad vs Poor Dad   Rich mom vs poor mom video, Rich dad vs poor mom video, Eid ul adha images.mp4",
+      "composer_mode": "rich_dad_cyan_podcast_vector",
+      "hook_module": "cinematic_crimson_ring_hook",
+      "visual_broll_modules": [
+        "visual_comparison_split",
+        "dark_data_hud_chart_gauge"
+      ],
+      "caption_system": "viral_stroke_pop",
+      "pacing_style": "zoom_blur_punch",
+      "extracted_best_techniques": "Bold split mindset contrast graphic (Mindset A vs Mindset B), high-contrast podcast vector icon stage"
+    },
+    {
+      "slug": "sometimes_the_idea_you_cant_let",
+      "short_name": "2into9 Warm Brand Story",
+      "file": "Sometimes, the idea you can’t let go of comes from something you deal with every day.For 2into9, it began with comfort…   Story behind the business video, Ad video of a brand that has a good story, Story of th~.mp4",
+      "composer_mode": "story_2into9_doc_panels",
+      "hook_module": "split_arch_ai_cards",
+      "visual_broll_modules": [
+        "visual_comparison_split",
+        "paper_collage_scrapbook"
+      ],
+      "caption_system": "left_editorial_bar",
+      "pacing_style": "rack_focus_editorial_cut",
+      "extracted_best_techniques": "Documentary dual-panel story framing, atmospheric dark gradient scrim, warm editorial subtitle rhythm"
+    },
+    {
+      "slug": "thinking_with_the_wrong_head_john",
+      "short_name": "Ivory Dossier Grid & Red Calendar Tag",
+      "file": "Thinking with the wrong head  John Kiriakou on honeytraps [Video]   How to become a cia agent, Spy podcasts, Books about cia.mp4",
+      "composer_mode": "kiriakou_ivory_dossier_calendar",
+      "hook_module": "dslr_paper_hook",
+      "visual_broll_modules": [
+        "paper_collage_scrapbook",
+        "visual_comparison_split"
+      ],
+      "caption_system": "left_editorial_bar",
+      "pacing_style": "zoom_blur_punch",
+      "extracted_best_techniques": "Ivory dossier document grid, red highlighter circle & stamp tag, documentary evidence cutout feel"
+    },
+    {
+      "slug": "trial_reels_the_smart_way_to",
+      "short_name": "Trial Reels Blue Brackets & Phone Mockup",
+      "file": "Trial Reels The Smart Way to Reach Non-Followers   Instagram story ideas for business, Story ideas for reels, Business ig stories.mp4",
+      "composer_mode": "trial_reels_blue_phone_brackets",
+      "hook_module": "split_arch_ai_cards",
+      "visual_broll_modules": [
+        "split_screen_arch_pip",
+        "floating_icon_callout_aroll"
+      ],
+      "caption_system": "dual_scale_kinetic",
+      "pacing_style": "whip_blur_sweep",
+      "extracted_best_techniques": "Asymmetric phone-frame UI mockup beside/above live speaker, bold corner alignment brackets"
+    },
+    {
+      "slug": "video_best_islamic_videos_for_youtube",
+      "short_name": "Warm Glass Top Icons & Neon Lime Pills",
+      "file": "⁨⁨⁨🌱 برای رشد سریع و اصولی 👇🏻فقط کافیه کلمه “اکیپ” رو کامنت کنید و تیم ما تخصصی روی تارگت های فرو.ش بیزنس شما تمر… [Video]   Best islamic videos for youtube, Youtube channels islamic, Video editing.mp4",
+      "composer_mode": "lime_glow_top_icons_pills",
+      "hook_module": "punch_zoom_kinetic_hook",
+      "visual_broll_modules": [
+        "floating_icon_callout_aroll",
+        "punch_zoom_active_keyword"
+      ],
+      "caption_system": "active_word_pill",
+      "pacing_style": "micro_zoom_rhythm",
+      "extracted_best_techniques": "Floating vector icon badges above head with soft glow, crisp active-keyword pill highlight"
+    },
+    {
+      "slug": "video_ideias_imagens_de_movimento_midias",
+      "short_name": "Warm Lime Bokeh & Glass Data Charts",
+      "file": "اهمیت ساعت پست گذاری ‼️اگر هم نیاز به صفر تا صد محتوا دارید؛ کلمه “اکیپ” کامنت کنید 🫀‌🪐 هشتگ‌ها #تولیدمحتوا #ادمی… [Vídeo]   Ideias, Imagens de movimento, Mídias sociais.mp4",
+      "composer_mode": "persian_top_header_glass_chart",
+      "hook_module": "dark_youtube_player_hook",
+      "visual_broll_modules": [
+        "dark_data_hud_chart_gauge",
+        "rack_focus_glass_metric"
+      ],
+      "caption_system": "frosted_strip",
+      "pacing_style": "zoom_blur_punch",
+      "extracted_best_techniques": "Animated glowing multi-bar equalizer chart HUD, top-docked glass analytics header over live talking head"
+    },
+    {
+      "slug": "viral_reels_edit_after_effects_free",
+      "short_name": "Viral AE Graph-Paper Blueprint",
+      "file": "Viral reels Edit   After Effects   Free business plan, How to make a business plan, How to make money from home.mp4",
+      "composer_mode": "viral_ae_graph_blueprint",
+      "hook_module": "blueprint_graph_hook",
+      "visual_broll_modules": [
+        "editorial_vector_matrix_card",
+        "paper_collage_scrapbook"
+      ],
+      "caption_system": "viral_stroke_pop",
+      "pacing_style": "zoom_blur_punch",
+      "extracted_best_techniques": "Graph-paper technical blueprint card with corner registration nodes, crisp stat callout typography, red bold emphasis"
+    },
+    {
+      "slug": "your_bachelors_degree_in_italy_could",
+      "short_name": "Italy Diagonal & Split-Text Explainer",
+      "file": "Your bachelor’s degree in Italy could be more affordable than you think.   Bollywood movies dialogue, Famous movie dialogue on whatsapp, Apply now.mp4",
+      "composer_mode": "italy_diagonal_explainer",
+      "hook_module": "diagonal_ribbon_hook",
+      "visual_broll_modules": [
+        "visual_comparison_split",
+        "floating_icon_callout_aroll"
+      ],
+      "caption_system": "active_word_pill",
+      "pacing_style": "whip_blur_sweep",
+      "extracted_best_techniques": "Diagonal ribbon callout strip, dual-column explainer badges, active-word color highlight over speaker"
+    }
+  ]
+}
