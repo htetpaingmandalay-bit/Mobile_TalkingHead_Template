@@ -40,6 +40,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR / "scripts"))
+import platform_profile as pp
+
 INPUT_DIR = ROOT_DIR / "input"
 WORK_DIR = ROOT_DIR / "work"
 ENV_PATH = ROOT_DIR / ".env"
@@ -349,11 +352,13 @@ def cut_and_level_media(
 
         a_filter_file.write_text("\n".join(a_lines), encoding="utf-8")
 
+        fc_flag = pp.ffmpeg_filter_complex_script_flag()
+
         print(f"[Cut] Rendering spliced video ({n} speech segment(s), {target_fps}fps CFR)...")
         proc_v = run_cmd([
             "ffmpeg", "-hide_banner", "-loglevel", "error",
             "-i", str(video_path),
-            "-/filter_complex", str(v_filter_file),
+            fc_flag, str(v_filter_file),
             "-map", "[vout]",
             "-an",
             "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
@@ -367,7 +372,7 @@ def cut_and_level_media(
         proc_a = run_cmd([
             "ffmpeg", "-hide_banner", "-loglevel", "error",
             "-i", str(video_path),
-            "-/filter_complex", str(a_filter_file),
+            fc_flag, str(a_filter_file),
             "-map", "[aout]",
             "-vn",
             "-ac", "1", "-ar", "48000", "-c:a", "pcm_s16le",

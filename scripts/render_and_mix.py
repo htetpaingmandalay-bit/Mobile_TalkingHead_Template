@@ -535,7 +535,7 @@ def mix_audio_master(timeline: dict, out_wav: Path, bgm_mode: str = "custom-only
         proc_mix = run_cmd([
             "ffmpeg", "-hide_banner", "-loglevel", "error",
             *inputs,
-            "-/filter_complex", str(filter_script),
+            pp.ffmpeg_filter_complex_script_flag(), str(filter_script),
             "-map", "[mixout]",
             "-ac", "2", "-ar", "48000", "-c:a", "pcm_s16le",
             "-y", str(premaster_wav),

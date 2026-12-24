@@ -15,8 +15,11 @@ from __future__ import annotations
 
 import os
 import platform
+import re
 import shutil
+import subprocess
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -104,6 +107,69 @@ def npx_bin() -> str:
 
 def python_bin() -> str:
     return sys.executable or ("python" if is_windows() else "python3")
+
+
+@lru_cache(maxsize=1)
+def ffmpeg_major_version() -> int | None:
+    """Return the installed FFmpeg major version (e.g. 4, 6, 7, 8), or None if unknown."""
+    try:
+        proc = subprocess.run(
+            ["ffmpeg", "-version"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+    except OSError:
+        return None
+
+    output = proc.stdout or proc.stderr or ""
+    first_line = output.splitlines()[0] if output else ""
+    m = re.search(r"ffmpeg\s+version\s+n?(\d+)\.(\d+)", first_line, re.IGNORECASE)
+    if m:
+        return int(m.group(1))
+    m_date = re.search(r"ffmpeg\s+version\s+(20\d{2})-(\d{2})-", first_line, re.IGNORECASE)
+    if m_date:
+        year, month = int(m_date.group(1)), int(m_date.group(2))
+        return 7 if (year > 2024 or (year == 2024 and month >= 4)) else 6
+    m_rev = re.search(r"ffmpeg\s+version\s+N-(\d+)", first_line)
+    if m_rev:
+        return 7 if int(m_rev.group(1)) >= 114000 else 6
+    return None
+
+
+@lru_cache(maxsize=1)
+def ffmpeg_filter_complex_script_flag() -> str:
+    """Return '-/filter_complex' on FFmpeg 7+ and '-filter_complex_script' on FFmpeg < 7.
+
+    FFmpeg 7.0 deprecated '-filter_complex_script' in favor of '-/filter_complex'
+    (and FFmpeg 8+ removed '-filter_complex_script'), while Ubuntu/Colab Linux
+    ships FFmpeg 4.4 / 6.x which only supports '-filter_complex_script'.
+    """
+    major = ffmpeg_major_version()
+    if major is not None:
+        return "-/filter_complex" if major >= 7 else "-filter_complex_script"
+
+    try:
+        proc = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-h", "long"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+        help_text = (proc.stdout or "") + "\n" + (proc.stderr or "")
+        if "-filter_complex_script" in help_text:
+            return "-filter_complex_script"
+        if proc.returncode == 0 and help_text.strip():
+            return "-/filter_complex"
+    except OSError:
+        pass
+    return "-filter_complex_script"
 
 
 def align_device() -> str:
